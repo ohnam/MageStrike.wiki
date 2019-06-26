@@ -1,0 +1,6 @@
+ - Fire
+ - Earth
+ - Electric
+ - Water
+ - Dark
+ - Light
