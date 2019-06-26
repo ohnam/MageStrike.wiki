@@ -1,3 +1,4 @@
+Spells have a type:
  - Fire
  - Earth
  - Electric
