@@ -8,6 +8,6 @@ Welcome to the MageStrike wiki!
 
 - During game play, the teammates of the Captain will fight to control the map on 3D map in FPS (Counter-Strike).
 
-- The game is won when the Captain is defeated
+- The game is won when a Captain is defeated
 
 
