@@ -8,7 +8,4 @@ Welcome to the MageStrike wiki!
 
 - The game is won when the Captain is defeated
 
-- 
-
-- 
 
