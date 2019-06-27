@@ -1,6 +1,6 @@
 Welcome to the MageStrike wiki!
 
-- MageStrike is game that incorporates[Magic the Gathering](https://en.wikipedia.org/wiki/Magic:_The_Gathering) with Counter Strike.
+- MageStrike is game that incorporates [Magic the Gathering](https://en.wikipedia.org/wiki/Magic:_The_Gathering) with [Counter-Strike](https://en.wikipedia.org/wiki/Counter-Strike).
 
 - MageStrike has team vs team game where mages duel against each other with the help of their teammates.
 
