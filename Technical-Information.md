@@ -1,1 +1,6 @@
 Tech....
+
+Roles:
+
+- Server
+- Client
